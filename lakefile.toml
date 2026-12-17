@@ -1,0 +1,12 @@
+name = "Problem02"
+defaultTargets = ["Problem02"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Problem02"
+roots = ["Problem02.Audit", "Problem02.Audit2", "Problem02.Relabel"]
+leanOptions = { autoImplicit = false }

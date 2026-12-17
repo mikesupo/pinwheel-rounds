@@ -1,0 +1,289 @@
+S.A.I.L.   /   PROBLEM 02   /   PREPRINT   /   v1.0
+17 December 2026   /   Plain text edition
+
+Notation. Subscripts use underscores. Braces group expressions.
+Juxtaposition in arithmetic means multiplication.
+
+BEGIN MANUSCRIPT
+
+WHEN FINITE PINWHEEL SCHEDULES CANNOT BE SPLIT INTO ROUNDS
+
+Michael S. Moniz    /    Solo Artificial Intelligence Laboratory
+
+For each number of visits k >= 5, we give feasible instances that admit a
+permutation of all tasks in the first block but no schedule with a
+permutation in every block. Among such counterexamples, the minimum number
+of tasks with required gap below the block length is k - 1. In our family,
+lowering any one of the k - 2 equal short requirements by a single unit
+restores rounds.
+
+1. THE ALL-ROUND QUESTION
+
+An instance of k-Visits Covering has n tasks with integer requirements 1 <=
+f_i <= kn. A schedule is a word of length kn with k visits to each task.
+Every window of f_i consecutive positions contains at most one visit to i
+[1, Definition 2]. There is no wraparound. Equivalently, successive visits
+to i are at least f_i positions apart. Any closer pair fits in such a
+window, which can be shifted left at the end of the word.
+
+Split the word into k consecutive rows of length n. In a round schedule
+every row is a permutation of the tasks. For two visits, Kanellopoulos [1,
+Lemma 3] proves that any feasible instance admits a schedule whose first row
+is a permutation. The second row is then a permutation too. Section 6 of [1]
+asks about extending this property to more visits. We call an instance a
+counterexample if it admits a schedule but no round schedule.
+
+Theorem 1. For k = 5 and every n >= 15, and for each k >= 6 and every n >=
+3k - 4, there is a counterexample admitting a schedule whose first row is a
+permutation. At each such k, the minimum number of tasks with f_i < n among
+all counterexamples is k - 1. The bounds on n are sufficient.
+
+Set m = k - 2. Divide n - m by m + 1 to obtain quotient b and remainder e.
+Thus
+
+    n = m + (m + 1)b + e,     0 <= e <= m,     d = n - mb + 1 = m + b + e + 1.
+
+  Tasks                                  Number        Required gap
+  T                                      1             2
+  A, B, C and E_i for 3 <= i <= m - 1    m             d
+  F_i for 1 <= i <= n - 2m - 1           n - 2m - 1    n
+  X_i for 1 <= i <= m - 1                m - 1         n + 1
+  Z                                      1             n + b
+
+For m = 3 we have b >= 3, and for m >= 4 we have b >= 2. Hence (m - 2)b >= m
+and 2 < d < n. The multiplicities sum to n. The largest requirement n + b is
+at most kn.
+
+2. WHY NO ROUND SCHEDULE EXISTS
+
+COUNTING THE SHORT SLOTS
+
+Call a task short if f_i < n, long if f_i >= n, and strict if f_i > n. In
+any feasible word a long task occurs at most once per row, hence exactly
+once since there are k visits. If there are s short tasks, each row has s
+short slots even if some labels repeat. A move from column p to column q in
+the next row has gap n + q - p. Long tasks move weakly right and strict
+tasks move strictly right.
+
+Let S_r(t) count short slots through column t of row r. No long task enters
+the prefix from the right. Subtracting long counts from the common prefix
+size gives
+
+    S_{r+1}(t) - S_r(t) = number of long tasks crossing cut t from left to right.
+
+For a strict task moving from p to q, use cut p. At least one long task
+crosses, and the entire new prefix lies before q. The number of short slots
+before this task therefore increases in each of the k - 1 transitions. It
+lies between 0 and s, so s >= k - 1. If there is no strict task, repeating
+any permutation works. This proves the lower bound for all counterexamples.
+
+STRICT TASKS RETAIN THEIR ORDER
+
+Suppose our instance admits rounds. Here s = m + 1 = k - 1. Equality in the
+count forces exactly r - 1 short slots before each strict task in row r.
+Call these the left group and the remaining short slots the right group. No
+short slot lies between two strict tasks.
+
+Write p(r,1) < ... < p(r,m) for the strict columns. For transition r let L_r
+= p(r,1) and R_r = p(r+1,m). At any cut L_r <= t < R_r the old prefix has at
+least r - 1 short slots and the new one at most r. At most one long task
+crosses. If two strict tasks start at x < y, the one at y crosses cut y in
+this interval. The one at x must finish at or before y. Thus ranks are fixed
+and
+
+    p(r+1,h) <= p(r,h+1)     for 1 <= h < m.     (1)
+
+TWO CONSECUTIVE TRANSITIONS
+
+A strict task crosses cut L_r, so the new prefix has at least r short slots
+and precedes all new strict columns. All r new left slots are at or before
+L_r. At cut R_r - 1 a strict task also crosses, and the new prefix has
+exactly r short slots. The old prefix has only its r - 1 left slots. Thus
+all old right slots are at or beyond R_r. The left group grows by one, so a
+label must move from the old right to the new left. Its gap is at most n -
+(R_r - L_r).
+
+Let j be the rank of Z and z_u = p(u,j). For r = j and r = j + 1 iterate (1)
+backward j - 1 times and forward m - j times, allowing zero steps. This
+gives
+
+    L_r <= z_{r-j+1},          R_r >= z_{r+1+m-j}.
+
+The row pairs are (1,m+1) and (2,m+2), including both extreme ranks. Each
+spans m advances of at least b. Both widths are at least mb, and only T can
+meet a gap at most n - mb = d - 1. It must end the first move on the left
+and start the second on the right in the same row. This contradicts its
+single occurrence there.
+
+3. CONSTRUCTING A FEASIBLE SCHEDULE
+
+WHERE EACH TASK GOES
+
+Use rows and columns starting at 1. Set H_i = m + ib for 0 <= i <= m + 1.
+Write H = H_1, I = H_2, J = H_m and N = H_{m+1} = n - e. Then H + 1 <= I <=
+mb by (m - 2)b >= m. In row r place X_i at i + r - 1 and Z at H_{r-1}. Place
+E_i at H_i for r <= i and at i thereafter.
+
+The table gives the four other short slots in each row. Read each string in
+the order of the listed columns. Omit the third line and all E_i when m = 3.
+
+  Row                Columns           Labels
+  1                  H, I, J, n        ABCA
+  2                  1, I, J, N        BCTA
+  3 through m - 1    1, 2, J, N        BCTA
+  m                  1, 2, J, N        BCTB
+  m + 1              1, 2, m, N        CATT
+  m + 2              1, 2, m, m + 1    CBTA
+
+The short slots are columns 1 through r - 1 and the columns H_i for r <= i
+<= m + 1, with N replaced by n in row 1. The X_i occupy r through r + m - 2.
+Next comes Z, since H_{r-1} - (r + m - 2) = 1 + (r - 1)(b - 1). It precedes
+the right short slots whenever they exist.
+
+FILLING THE REMAINING COLUMNS
+
+There are n - 2m - 1 = (m + 1)(b - 1) + e remaining tasks. Place them in
+increasing order of subscript in the unused columns. To see their motion
+directly, for 0 <= h <= m and 1 <= j <= b - 1 put l = h(b - 1) + j. The
+column of F_l is
+
+    H_h + j + max(0, r - h - 2).     (2)
+
+For h <= r - 2 this equals m + r - 2 + h(b - 1) + j. These blocks fill the
+interval from m + r - 1 through H_{r-1} - 1, between the last X_i and Z. For
+h >= r - 1 they fill precisely the interiors between H_h and H_{h+1}. The
+final e tasks, indexed by (m+1)(b-1)+u for 1 <= u <= e, occupy N + u except
+in row 1, where they occupy N + u - 1. Each F_l therefore moves weakly right
+and has gap at least n.
+
+VISIT COUNTS AND GAPS
+
+Each X_i advances by one and Z by b. Each E_i drops only once, by H_i - i =
+mb - (m - i)(b - 1) <= mb - 1, giving gap at least d. In the table A doubles
+in row 1 and misses row m, B doubles in row m and misses row m + 1, and T
+misses row 1 and doubles in row m + 1. Hence every task occurs k times.
+
+4. THE EXACT ONE-UNIT THRESHOLD
+
+COMPLETING THE FEASIBILITY PROOF
+
+The within-row gaps of A and B are n - H >= d and N - 1 >= d, respectively.
+The first follows from H + 1 <= mb, and the second from N - 1 - d = mb - e -
+2 >= 0. A jump skipping a row exceeds n. Between adjacent rows, the drops of
+A, B and C are bounded respectively by e, I - 1 and max(J - I, I - 2). Each
+bound is at most mb - 1.
+
+Task T stays at J from row 2 through row m, visits m and N in row m + 1, and
+ends at m. Its three exceptional gaps are d - 1, N - m and m + e, all at
+least 2. The final row is a permutation. Reversing the entire word preserves
+the gaps in reverse order and makes its first row a permutation. This proves
+Theorem 1.
+
+CHANGING JUST ONE REQUIREMENT
+
+Corollary 2. Choose any one of the m tasks of requirement d, replace its
+requirement by an integer a with 1 <= a <= kn, and keep the others fixed. A
+round schedule exists exactly when a <= d - 1.
+
+Proof. Swapping the names of A and the chosen task preserves every row
+permutation and carries each requirement with its task. It therefore
+suffices to treat A. If a >= d, any round schedule would also work at a = d,
+which Section 2 excludes. To attain d - 1, keep the same strict placements
+and index the short tasks in the following order, omitting the E_i when m =
+3.
+
+    B, C, E_3, ..., E_{m-1}, A, T.
+
+Place the task of index i at H_i through row i and at i thereafter. Use N
+even in row 1. Formula (2) still applies, with the final e tasks now at N +
+u throughout. This fills every row with one copy of each label.
+
+The only drop of task i is H_i - i = m + i(b - 1). For i <= m - 1 it is at
+most mb - 1, giving gap at least d. At i = m the drop is mb, giving A
+exactly d - 1. For T the drop is mb + b - 1, giving gap m + e + 1 >= 2. The
+same word works for any smaller positive a.
+
+SIX VISITS AND FOURTEEN TASKS
+
+Here m = 4, b = 2, e = 0 and d = 7. Write D for E_3, digits 1 through 5 for
+the F_i, and X,Y,W for the X_i. Read each column of words as one schedule
+from top to bottom. Reversing the entire left word gives the permutation
+Z54321WYXATDBC in its first row.
+
+  Row    Original, gap 7 for A    Rounds, gap 6 for A
+  1      XYWZ1A2B3D4C5A           XYWZ1B2C3D4A5T
+  2      BXYW1Z2C3D4T5A           BXYW1Z2C3D4A5T
+  3      BCXYW12Z3D4T5A           BCXYW12Z3D4A5T
+  4      BCDXYW123Z4T5B           BCDXYW123Z4A5T
+  5      CADTXYW1234Z5T           BCDAXYW1234Z5T
+  6      CBDTAXYW12345Z           BCDATXYW12345Z
+
+5. FORMAL VERIFICATION AND SCOPE
+
+FROM A WORD TO A THEOREM
+
+The Lean development numbers positions from zero and uses only the first kn
+slots. It checks all pairs of visits in the gap model and proves equivalence
+with the window model for f_i <= kn. A longer window would never fit in the
+word, so the cap matters.
+
+The construction assigns positions to visits and proves that each position
+identifies its task and visit. The obstruction applies to every candidate
+schedule, with all positions free.
+
+WHERE TO FIND THE STATEMENTS
+
+The declarations use the Problem02 namespace. The exact minimum combines the
+family’s short-task count with the lower bound for arbitrary instances.
+
+  Claim                               Lean declarations
+  Equivalence under the window cap    window_iff
+  Lower bound for arbitrary words     counterexample_short
+  Lower bound in the window model     counterexample_short_window
+  Obstruction in the round model      no_round_pos
+  The two constructions               sec3_schedule, relaxed_round
+  Main result in both models          theorem1, theorem1_window
+  Threshold for task A                corollary2_kn, corollary2_window
+  Threshold for any task of gap d     corollary2_any, corollary2_any_window
+
+CHECKS AND LIMITS
+
+Lean also checks both words and the requirement lists at (k,n) = (5,15),
+(6,14), (6,18), (7,17). These examples include the largest possible
+remainder e = m at (6,18).
+
+This argument does not determine the cases k = 3,4, the smallest n, or
+whether every feasible instance has a schedule with a permutation first row.
+The three-visit counterexample for packing [2, Lemma 59] concerns deadlines
+and a prescribed set of positions. Covering imposes minimum gaps, and here
+each row consists of n consecutive positions.
+
+REFERENCES
+
+[1] Sotiris Kanellopoulos. Finite Pinwheel Covering. In L. Chen and N.
+Megow, editors, ISAAC 2026, LIPIcs 399, pp. 45:1–45:16. Definition 2, Lemma
+3 and Section 6. In arXiv:2607.28574v5 (3 December 2026), the corresponding
+locations are Definition 2, Lemma 1 and Section 6.
+
+https://doi.org/10.4230/LIPIcs.ISAAC.2026.45
+
+https://arxiv.org/abs/2607.28574v5
+
+[2] Sotiris Kanellopoulos, Giorgos Mitropoulos, Christos Pergaminelis and
+Thanos Tolias. Hardness, Tractability and Density Thresholds of Finite
+Pinwheel Scheduling Variants. ICALP 2026, LIPIcs 374, pp. 122:1–122:23.
+Definition 2 and Lemma 59.
+
+https://doi.org/10.4230/LIPIcs.ICALP.2026.122
+
+Research note. Michael S. Moniz directed the project. Neon and Grok assisted
+exploration. Astra (ChatGPT) developed the family and proof and formalized
+relabelling. Claude formalized the main results. The proofs were rebuilt on
+Linux with Lean 4.19.0. This preprint has not undergone external peer
+review.
+
+© 2026 Michael S. Moniz. Paper under CC BY-NC-SA 4.0. Code under Apache 2.0.
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+END MANUSCRIPT

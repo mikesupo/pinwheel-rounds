@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying Zenodo preprint. It has not been peer reviewed."
+type: software
+title: "When finite pinwheel schedules cannot be split into rounds — proofs and code"
+authors:
+  - family-names: Moniz
+    given-names: Michael S.
+    orcid: "https://orcid.org/0009-0002-7869-5183"
+    affiliation: "Solo Artificial Intelligence Laboratory (S.A.I.L.)"
+version: "1.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/mikesupo/pinwheel-rounds"
+license: Apache-2.0
+preferred-citation:
+  type: generic
+  title: "When finite pinwheel schedules cannot be split into rounds"
+  authors:
+    - family-names: Moniz
+      given-names: Michael S.
+      orcid: "https://orcid.org/0009-0002-7869-5183"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25315527"
+  url: "https://doi.org/10.5281/zenodo.25315527"
+  notes: "Zenodo preprint. Not peer reviewed."
