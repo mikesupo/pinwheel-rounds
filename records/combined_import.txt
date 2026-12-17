@@ -1,0 +1,21 @@
+Problem02.theorem1 {k n : ℕ} (h : Problem02.InRange k n) :
+  (∀ (i : Fin n), 1 ≤ Problem02.kReq k n (Problem02.kD k n) i ∧ Problem02.kReq k n (Problem02.kD k n) i ≤ k * n) ∧
+    (∃ w, Problem02.IsSchedule k n (Problem02.kReq k n (Problem02.kD k n)) w ∧ ∀ (t : Fin n), ∃ c < n, w c = t) ∧
+      (¬∃ w, Problem02.IsSchedule k n (Problem02.kReq k n (Problem02.kD k n)) w ∧ Problem02.IsRound k n w) ∧
+        (Problem02.shortSet n (Problem02.kReq k n (Problem02.kD k n))).card = k - 1
+Problem02.theorem1_window {k n : ℕ} (h : Problem02.InRange k n) :
+  (∃ w, Problem02.IsWindowSchedule k n (Problem02.kReq k n (Problem02.kD k n)) w ∧ ∀ (t : Fin n), ∃ c < n, w c = t) ∧
+    ¬∃ w, Problem02.IsWindowSchedule k n (Problem02.kReq k n (Problem02.kD k n)) w ∧ Problem02.IsRound k n w
+Problem02.counterexample_short_window {β : Type} [Fintype β] [DecidableEq β] {k n : ℕ} {g : β → ℕ} (hk : 1 ≤ k)
+  (hcap : ∀ (t : β), g t ≤ k * n) (hs : ∃ w, Problem02.IsWindowSchedule k n g w)
+  (hno : ¬∃ w, Problem02.IsWindowSchedule k n g w ∧ Problem02.IsRound k n w) : k - 1 ≤ (Problem02.shortSet n g).card
+Problem02.corollary2_any_window {k n : ℕ} (h : Problem02.InRange k n) (i : Fin n)
+  (hi : Problem02.kReq k n (Problem02.kD k n) i = Problem02.kD k n) {a : ℕ} (ha : a ≤ k * n) :
+  (∃ w,
+      Problem02.IsWindowSchedule k n (fun t => if t = i then a else Problem02.kReq k n (Problem02.kD k n) t) w ∧
+        Problem02.IsRound k n w) ↔
+    a ≤ Problem02.kD k n - 1
+'Problem02.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.theorem1_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.counterexample_short_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.corollary2_any_window' depends on axioms: [propext, Classical.choice, Quot.sound]

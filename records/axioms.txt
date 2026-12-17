@@ -1,0 +1,180 @@
+rebuild Defs
+rebuild Rows
+rebuild Word
+rebuild NoRounds
+rebuild Family
+rebuild Controls
+rebuild Audit
+'Problem02.short_add_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.mem_longSet' depends on axioms: [propext, Quot.sound]
+'Problem02.Lc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.Lc_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.cnt_le_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.cnt_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.cnt_ge_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.lower_bound_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.row_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.long_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.long_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.colOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.step_of_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.rowData_of_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.card_of_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.round_of_no_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.counterexample_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.roundPos_of_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.mem_strictSet' depends on axioms: [propext, Quot.sound]
+'Problem02.scount_le_short' depends on axioms: [propext, Quot.sound]
+'Problem02.scount_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.image_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.card_belowSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.scount_add_lcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.sc_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.strict_moves' depends on axioms: [propext, Quot.sound]
+'Problem02.mem_cross_self' depends on axioms: [propext, Quot.sound]
+'Problem02.strict_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.step_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.strict_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.strict_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.no_short_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.cross_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.no_short_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.no_short_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.order_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.interleave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.order_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.order_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.advance' depends on axioms: [propext, Quot.sound]
+'Problem02.no_round_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.famD_add' depends on axioms: [propext]
+'Problem02.card_fin_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.IsSchedule.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.fam_facts' depends on axioms: [propext, Quot.sound]
+'Problem02.fam_strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.fam_strict_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.fam_short_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.fam_short_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.fam_short_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.family_no_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.family_no_round_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.family_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.isSchedule_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.req_5_15' does not depend on any axioms
+'Problem02.req_6_14' does not depend on any axioms
+'Problem02.req_6_18' does not depend on any axioms
+'Problem02.req_7_17' does not depend on any axioms
+'Problem02.counterexample_5_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.threshold_5_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.round_word_fails_5_15' depends on axioms: [propext]
+'Problem02.counterexample_6_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.threshold_6_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.round_word_fails_6_14' depends on axioms: [propext]
+rebuild Visits
+rebuild Columns
+rebuild Sec3
+rebuild Sec3Proof
+rebuild Window
+rebuild Relaxed
+rebuild Theorems
+rebuild Controls2
+rebuild Audit2
+'Problem02.VisitData.left_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.natWord_val' depends on axioms: [propext]
+'Problem02.VisitData.word_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.mono_of_gap' depends on axioms: [propext, Quot.sound]
+'Problem02.VisitData.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.VisitData.first_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.VisitData.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.VisitData.rev' depends on axioms: [propext, Quot.sound]
+'Problem02.rev_gap' depends on axioms: [propext, Quot.sound]
+'Problem02.natWord_rev' depends on axioms: [propext]
+'Problem02.slot_gap' depends on axioms: [propext, Quot.sound]
+'Problem02.slot_lt' depends on axioms: [propext, Quot.sound]
+'Problem02.slot_inv' depends on axioms: [propext, Quot.sound]
+'Problem02.slot_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.Par.facts' depends on axioms: [propext, Quot.sound]
+'Problem02.Hc_succ' depends on axioms: [propext, Quot.sound]
+'Problem02.Hc_mono' depends on axioms: [propext, Quot.sound]
+'Problem02.Hc_lt' depends on axioms: [propext, Quot.sound]
+'Problem02.E_drop' depends on axioms: [propext, Quot.sound]
+'Problem02.hF_eq' depends on axioms: [propext, Quot.sound]
+'Problem02.hF_lt' depends on axioms: [propext, Quot.sound]
+'Problem02.hF_le' depends on axioms: [propext, Quot.sound]
+'Problem02.colF_mono' depends on axioms: [propext, Quot.sound]
+'Problem02.colF_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.colF_left' depends on axioms: [propext, Quot.sound]
+'Problem02.colF_right' depends on axioms: [propext, Quot.sound]
+'Problem02.right_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.Hc_le_N' depends on axioms: [propext, Quot.sound]
+'Problem02.left_bound' does not depend on any axioms
+'Problem02.left_width' depends on axioms: [propext, Quot.sound]
+'Problem02.s3row_0' does not depend on any axioms
+'Problem02.s3row_1' does not depend on any axioms
+'Problem02.s3row_2' does not depend on any axioms
+'Problem02.s3row_3' does not depend on any axioms
+'Problem02.s3row_ge' depends on axioms: [propext, Quot.sound]
+'Problem02.s3col_0' does not depend on any axioms
+'Problem02.s3col_1' does not depend on any axioms
+'Problem02.s3col_2' does not depend on any axioms
+'Problem02.s3col_3' does not depend on any axioms
+'Problem02.s3col_E' depends on axioms: [propext, Quot.sound]
+'Problem02.s3col_Fm' depends on axioms: [propext, Quot.sound]
+'Problem02.s3col_Ft' depends on axioms: [propext, Quot.sound]
+'Problem02.s3col_X' depends on axioms: [propext, Quot.sound]
+'Problem02.s3col_Z' depends on axioms: [propext, Quot.sound]
+'Problem02.task_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.Hc_ge' depends on axioms: [propext, Quot.sound]
+'Problem02.s3_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.s3left_ok' depends on axioms: [propext, Quot.sound]
+'Problem02.s3right_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.s3_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.famReq_eq' does not depend on any axioms
+'Problem02.s3_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.s3_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.s3_last' depends on axioms: [propext, Quot.sound]
+'Problem02.sec3_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.rxcol_0' does not depend on any axioms
+'Problem02.rxcol_1' does not depend on any axioms
+'Problem02.rxcol_S' depends on axioms: [propext, Quot.sound]
+'Problem02.rxcol_Fm' depends on axioms: [propext, Quot.sound]
+'Problem02.rxcol_Ft' depends on axioms: [propext, Quot.sound]
+'Problem02.rxcol_X' depends on axioms: [propext, Quot.sound]
+'Problem02.rxcol_Z' depends on axioms: [propext, Quot.sound]
+'Problem02.rx_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.rx_short' depends on axioms: [propext, Quot.sound]
+'Problem02.rx_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.rx_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.rx_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.rx_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.relaxed_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.corollary2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.kB_fam' depends on axioms: [propext, Quot.sound]
+'Problem02.kD_fam' depends on axioms: [propext, Quot.sound]
+'Problem02.kReq_fam' depends on axioms: [propext, Quot.sound]
+'Problem02.params_exist' depends on axioms: [propext, Quot.sound]
+'Problem02.famReq_le' depends on axioms: [propext, Quot.sound]
+'Problem02.famReq_pos' depends on axioms: [propext, Quot.sound]
+'Problem02.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.theorem1_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.counterexample_short_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.corollary2_kn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.corollary2_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.sec3Word_5_15' depends on axioms: [propext]
+'Problem02.rxWord_5_15' depends on axioms: [propext]
+'Problem02.kReq_5_15' does not depend on any axioms
+'Problem02.sec3Word_6_14' depends on axioms: [propext]
+'Problem02.rxWord_6_14' depends on axioms: [propext]
+'Problem02.kReq_6_14' does not depend on any axioms
+'Problem02.sec3Word_6_18' depends on axioms: [propext]
+'Problem02.rxWord_6_18' depends on axioms: [propext]
+'Problem02.kReq_6_18' does not depend on any axioms
+'Problem02.sec3Word_7_17' depends on axioms: [propext]
+'Problem02.rxWord_7_17' depends on axioms: [propext]
+'Problem02.kReq_7_17' does not depend on any axioms
+16 modules built
+'Problem02.rename_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.corollary2_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem02.corollary2_any_window' depends on axioms: [propext, Classical.choice, Quot.sound]

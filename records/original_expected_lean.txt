@@ -1,0 +1,50 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+built Defs
+built Rows
+built Word
+built NoRounds
+built Family
+built Controls
+built Audit
+built Visits
+built Columns
+built Sec3
+built Sec3Proof
+built Window
+built Relaxed
+built Theorems
+built Controls2
+built Audit2
+build PASS: 16 modules, 160 axiom reports (160 listed in the audits), only propext, Classical.choice, Quot.sound
+   Problem02.lower_bound ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.counterexample_short ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.no_round_pos ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.family_no_round ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.family_no_round_ge ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.family_minimal ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.counterexample_5_15 ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.threshold_5_15 ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.sec3_schedule ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.relaxed_round ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.corollary2 ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.window_iff ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.params_exist ['Quot.sound', 'propext']
+   Problem02.theorem1 ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.theorem1_window ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.counterexample_short_window ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.corollary2_kn ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.corollary2_window ['Classical.choice', 'Quot.sound', 'propext']
+   Problem02.sec3Word_6_18 ['propext']
+   Problem02.rxWord_7_17 ['propext']
+mutation rejected (no_round_pos with n <= f t + s*b for the other short tasks): 440:4: error: omega could not prove the goal:
+mutation rejected (no_round_pos allowing k - 1 strict tasks): 421:30: error: omega could not prove the goal:
+mutation rejected (no_round_pos with z advancing only b - 1 per row): 432:33: error: application type mismatch
+mutation rejected (family with middle requirement d - 1): 168:16: error: omega could not prove the goal:
+mutation rejected (lower bound k instead of k - 1): 157:2: error: omega could not prove the goal:
+mutation rejected (Section 3 with the F tail at N + u in row 0 (meets A at n)): 124:56: error: tactic 'assumption' failed
+mutation rejected (relaxed word with A at requirement d instead of d - 1): 228:27: error: tactic 'assumption' failed
+mutation rejected (relaxed word with the F tail at N + u - 1 (meets T at N)): 212:28: error: tactic 'assumption' failed
+mutation rejected (range k = 5 with n >= 14): 83:47: error: omega could not prove the goal:
+mutation rejected (window form = gap form with requirements up to kn + 1): 34:54: error: omega could not prove the goal:
+mutation rejected (manuscript word at (6, 18) with its first entry changed): 48:24: error: tactic 'decide' proved that the proposition
+lean_build PASS
