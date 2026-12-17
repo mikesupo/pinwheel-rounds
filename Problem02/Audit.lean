@@ -1,0 +1,72 @@
+/-
+S.A.I.L. Problem 02, Lean build Stage 1 (Claude). Axiom audit: every theorem and lemma
+of the six modules, in file order.
+-/
+import Problem02.Controls
+
+#print axioms Problem02.short_add_long
+#print axioms Problem02.mem_longSet
+#print axioms Problem02.Lc_le
+#print axioms Problem02.Lc_ge
+#print axioms Problem02.cnt_le_short
+#print axioms Problem02.cnt_step
+#print axioms Problem02.cnt_ge_row
+#print axioms Problem02.lower_bound_rows
+#print axioms Problem02.row_lt
+#print axioms Problem02.long_unique
+#print axioms Problem02.long_exists
+#print axioms Problem02.colOf_spec
+#print axioms Problem02.step_of_cols
+#print axioms Problem02.rowData_of_schedule
+#print axioms Problem02.card_of_schedule
+#print axioms Problem02.lower_bound
+#print axioms Problem02.round_of_no_strict
+#print axioms Problem02.counterexample_short
+#print axioms Problem02.roundPos_of_word
+#print axioms Problem02.mem_strictSet
+#print axioms Problem02.scount_le_short
+#print axioms Problem02.scount_split
+#print axioms Problem02.image_row
+#print axioms Problem02.card_belowSet
+#print axioms Problem02.scount_add_lcount
+#print axioms Problem02.sc_cross
+#print axioms Problem02.strict_moves
+#print axioms Problem02.mem_cross_self
+#print axioms Problem02.strict_step
+#print axioms Problem02.step_ge
+#print axioms Problem02.strict_row
+#print axioms Problem02.strict_trans
+#print axioms Problem02.no_short_old
+#print axioms Problem02.cross_one
+#print axioms Problem02.no_short_new
+#print axioms Problem02.no_short_between
+#print axioms Problem02.order_step
+#print axioms Problem02.interleave
+#print axioms Problem02.order_all
+#print axioms Problem02.order_le
+#print axioms Problem02.chain
+#print axioms Problem02.advance
+#print axioms Problem02.no_round_pos
+#print axioms Problem02.famD_add
+#print axioms Problem02.card_fin_filter
+#print axioms Problem02.IsSchedule.mono
+#print axioms Problem02.fam_facts
+#print axioms Problem02.fam_strict_iff
+#print axioms Problem02.fam_strict_card
+#print axioms Problem02.fam_short_sub
+#print axioms Problem02.fam_short_le
+#print axioms Problem02.fam_short_card
+#print axioms Problem02.family_no_round
+#print axioms Problem02.family_no_round_ge
+#print axioms Problem02.family_minimal
+#print axioms Problem02.isSchedule_of_check
+#print axioms Problem02.req_5_15
+#print axioms Problem02.req_6_14
+#print axioms Problem02.req_6_18
+#print axioms Problem02.req_7_17
+#print axioms Problem02.counterexample_5_15
+#print axioms Problem02.threshold_5_15
+#print axioms Problem02.round_word_fails_5_15
+#print axioms Problem02.counterexample_6_14
+#print axioms Problem02.threshold_6_14
+#print axioms Problem02.round_word_fails_6_14
